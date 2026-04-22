@@ -1,0 +1,42 @@
+[
+    {
+        "type": "income",
+        "amount": 100000.0,
+        "category": "Salario",
+        "date": "2026-04-22",
+        "description": "",
+        "currency": "PYG"
+    },
+    {
+        "type": "income",
+        "amount": 1000000.0,
+        "category": "Salario",
+        "date": "2026-04-22",
+        "description": "",
+        "currency": "PYG"
+    },
+    {
+        "type": "expense",
+        "amount": 800000.0,
+        "category": "Servicios",
+        "date": "2026-04-06",
+        "description": "",
+        "currency": "PYG"
+    },
+    {
+        "type": "income",
+        "amount": 909009.0,
+        "category": "Salario",
+        "date": "2026-04-22",
+        "description": "",
+        "currency": "PYG"
+    },
+    {
+        "type": "income",
+        "amount": 8.0,
+        "category": "Salario",
+        "date": "2026-04-22",
+        "description": "",
+        "currency": "EUR"
+    }
+]
